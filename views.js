@@ -77,7 +77,7 @@ function layout(opts) {
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="brand" href="/">
-      <span class="brand-mark">&lt;/&gt;</span>
+      <span class="brand-mark">XO</span>
       <span class="brand-text"><strong>${esc(CONFIG.brand)}</strong><small>${esc(CONFIG.tagline)}</small></span>
     </a>
     <nav class="site-nav">${navRight}</nav>

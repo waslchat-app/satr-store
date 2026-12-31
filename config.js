@@ -1,6 +1,6 @@
 // Central config. Everything that Saad may want to change lives here or in env vars.
 const CONFIG = {
-  brand: process.env.BRAND_NAME || 'سطر',
+  brand: process.env.BRAND_NAME || 'XO',
   tagline: process.env.BRAND_TAGLINE || 'خدمات برمجة وتطبيقات',
   // Any account registered with this email becomes the owner automatically.
   ownerEmail: (process.env.OWNER_EMAIL || 'adminadmin200911@gmail.com').trim().toLowerCase(),

@@ -14,7 +14,7 @@ app.set('trust proxy', 1);
 app.disable('x-powered-by');
 app.use(express.urlencoded({ extended: false, limit: '1mb' }));
 app.use(cookieSession({
-  name: 'satr_sid',
+  name: 'xo_sid',
   keys: [process.env.SESSION_SECRET || 'satr-dev-only-secret-change-me'],
   maxAge: 1000 * 60 * 60 * 24 * 30,
   httpOnly: true,
