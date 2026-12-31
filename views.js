@@ -126,7 +126,7 @@ function homePage({ services, user }) {
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <span class="eyebrow">متجر برمجة</span>
-      <h1>برمجة بتتنفذ صح،<br>من أول سطر.</h1>
+      <h1>برمجة بتتنفذ صح،<br>من أول كود.</h1>
       <p class="lead">تطبيقات موبايل، مواقع، بوتات واتساب، وأدوات بتوفر وقتك. اختار الخدمة، ابعت تفاصيل مشروعك، وكل طلب بياخد كود تتابع بيه الشغل خطوة بخطوة.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/order">اطلب شغلك دلوقتي</a>
