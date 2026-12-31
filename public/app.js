@@ -67,3 +67,10 @@
     });
   }
 })();
+
+// Register the service worker so the app installs on Android and can open offline.
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function () {});
+  });
+}
